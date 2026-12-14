@@ -1,4 +1,4 @@
-"""Run from this directory after building fast.so. See README."""
+"""Run the parameter study after completing verification. See README."""
 from pathlib import Path
 import csv
 from concurrent.futures import ProcessPoolExecutor
