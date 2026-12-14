@@ -1,0 +1,23 @@
+# Local Python and compiler outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.so
+*.o
+*.dll
+*.dylib
+# Local TeX builds: keep the named report and all figure PDFs
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+main.pdf
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
