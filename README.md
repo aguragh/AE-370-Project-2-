@@ -332,7 +332,7 @@ comparisons.
 ## Numerical Figures
 
 The [figures](figures/) directory contains the generated numerical
-figures in both PDF and PNG formats.
+figures in PDF formats.
 
 ### Verification and Convergence
 
